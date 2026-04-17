@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Testable Profile Card</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main>
+      <article data-testid="test-profile-card" class="profile-card">
+        <figure class="profile-avatar-container">
+          <img
+            data-testid="test-user-avatar"
+            src="./image.png"
+            alt="Backview of Professeur"
+            class="profile-avatar"
+          />
+        </figure>
+
+        <div class="profile-details">
+          <header>
+            <h1 data-testid="test-user-name">John Doe</h1>
+          </header>
+
+          <p data-testid="test-user-bio" class="profile-bio">
+            A passionate frontend developer who loves building accessible,
+            responsive, and highly testable web applications. Always learning
+            and exploring modern web standards.
+          </p>
+
+          <div
+            class="profile-time-container"
+            aria-live="polite"
+            aria-atomic="true"
+          >
+            <strong>Epoch Time:</strong>
+            <span data-testid="test-user-time"></span> ms
+          </div>
+
+          <div class="profile-lists">
+            <section>
+              <h2>Hobbies</h2>
+              <ul data-testid="test-user-hobbies">
+                <li>Writing clean code</li>
+                <li>Hiking mountain trails</li>
+                <li>Amateur photography</li>
+              </ul>
+            </section>
+
+            <section>
+              <h2>Dislikes</h2>
+              <ul data-testid="test-user-dislikes">
+                <li>Slow internet</li>
+                <li>Flaky automated tests</li>
+                <li>Cold coffee</li>
+              </ul>
+            </section>
+          </div>
+
+          <nav
+            data-testid="test-user-social-links"
+            aria-label="Social media profiles"
+            class="profile-social"
+          >
+            <ul>
+              <li>
+                <a
+                  href="https://x.com/MhideTech"
+                  data-testid="test-user-social-twitter"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Twitter</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://github.com/MhideTech"
+                  data-testid="test-user-social-github"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >GitHub</a
+                >
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </article>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
